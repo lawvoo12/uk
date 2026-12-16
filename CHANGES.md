@@ -748,3 +748,12 @@ All 12 NZ lawyers were confirmed by the site owner on the NZ Law Society registe
 - /nz/lawyers/acc-injury/dunedin is now indexable. /nz/sitemap.xml grows from 81 to 83 URLs.
 - ACC & Injury in Hamilton and Tauranga is still empty: no lawyer was found.
 - Only /nz pages changed. The UK, IE, CA and US sitemaps and pages are identical.
+
+## Update 44 — Hosting moved from Vercel to Netlify (16 Dec 2026)
+
+- The Vercel project was paused, so the app now runs on Netlify at https://lawvoo.netlify.app. lawvoo.com's proxy (lawvoo12/law, PR #6) points there.
+- `netlify.toml` (added on main by the site owner) serves `/uk-static/_next/*` from `/_next/*`, because of `assetPrefix`.
+- Privacy pages (UK, IE, CA, US, NZ) now name Netlify as the website host instead of Vercel. "Last updated" is 16 December 2026.
+  - The transfer wording stays: Netlify's DPA (4 Dec 2026) covers EU–US DPF certification, EU SCCs and the UK IDTA.
+- Code comments now say Netlify instead of Vercel.
+- **Env vars on Netlify:** the UK, IE and US enquiry forms are ON by default. They need `GOOGLE_SHEETS_WEBHOOK_URL` and `GOOGLE_SHEETS_WEBHOOK_SECRET` set in Netlify → Project configuration → Environment variables, then a redeploy.

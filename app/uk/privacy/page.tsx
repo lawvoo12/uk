@@ -130,7 +130,7 @@ export default function PrivacyPolicyPage() {
                 <strong>Google</strong> — enquiries are stored in a Google Sheet and our email runs on Gmail.
               </li>
               <li>
-                <strong>Vercel</strong> — hosts the website.
+                <strong>Netlify</strong> — hosts the website.
               </li>
               <li>
                 <strong>Cloudflare</strong> — its Turnstile check helps stop automated spam on the form.
@@ -151,7 +151,7 @@ export default function PrivacyPolicyPage() {
           <section>
             <h2 className="mb-2 font-serif text-xl text-[#10233D]">6. International transfers</h2>
             <p>
-              Google, Vercel, Cloudflare and Resend may process data outside the UK, including in the USA. Where they
+              Google, Netlify, Cloudflare and Resend may process data outside the UK, including in the USA. Where they
               do, the transfer is protected by the UK&apos;s adequacy regulations (such as the UK–US data bridge) or
               by standard contractual clauses in their data processing terms.
             </p>

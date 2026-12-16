@@ -139,7 +139,7 @@ export default function NzPrivacyPolicyPage() {
               </li>
               <li>
                 <strong>Service providers that work for us:</strong> Google (enquiries are stored in a Google Sheet and
-                our email runs on Gmail), Vercel (website hosting), Cloudflare (its Turnstile check helps stop automated
+                our email runs on Gmail), Netlify (website hosting), Cloudflare (its Turnstile check helps stop automated
                 spam) and Resend (if switched on, an email alert to us when an enquiry arrives). They may use your
                 information only to provide their service to us.
               </li>

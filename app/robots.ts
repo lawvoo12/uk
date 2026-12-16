@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 import { SITE_URL } from "@/lib/seo/site";
 
-// Served at /robots.txt (only on the vercel.app address — lawvoo.com/robots.txt
+// Served at /robots.txt (only on the lawvoo.netlify.app address — lawvoo.com/robots.txt
 // belongs to the Netlify site). Lets search engines crawl everything except the
 // API routes, and points them to the UK, Ireland, Canada, US and New Zealand sitemaps.
 // (If this app is ever mounted under another app's domain as the /uk zone,
