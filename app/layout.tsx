@@ -11,7 +11,7 @@ const sourceSerif = Source_Serif_4({ subsets: ["latin"], variable: "--font-sourc
 
 export const metadata: Metadata = {
   // Makes canonical and social-share URLs absolute on your real domain
-  // (set NEXT_PUBLIC_SITE_URL in Vercel) instead of the vercel.app address.
+  // (set NEXT_PUBLIC_SITE_URL on Netlify) instead of the netlify.app address.
   metadataBase: new URL(SITE_URL),
   // Google Search Console "HTML tag" verification — paste only the content="..." value.
   verification: { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined },

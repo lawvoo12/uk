@@ -145,7 +145,7 @@ export default function IePrivacyPolicyPage() {
                 <strong>Google</strong> — enquiries are stored in a Google Sheet and our email runs on Gmail.
               </li>
               <li>
-                <strong>Vercel</strong> — hosts the website.
+                <strong>Netlify</strong> — hosts the website.
               </li>
               <li>
                 <strong>Cloudflare</strong> — its Turnstile check helps stop automated spam on the form.
@@ -163,7 +163,7 @@ export default function IePrivacyPolicyPage() {
             <p>
               We are based in the UK, so your enquiry is transferred from Ireland to the UK. The European Commission has
               decided that the UK gives an adequate level of protection (adequacy decisions renewed on 19 December 2025,
-              running until 27 December 2031). Google, Vercel, Cloudflare and Resend may process data in the USA; those
+              running until 27 December 2031). Google, Netlify, Cloudflare and Resend may process data in the USA; those
               transfers are covered by the EU–US Data Privacy Framework or by standard contractual clauses in their data
               processing terms.
             </p>

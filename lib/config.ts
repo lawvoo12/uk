@@ -1,6 +1,6 @@
 // ============================================================================
-// Site switches, read from environment variables (set them in Vercel →
-// Settings → Environment Variables, then redeploy — most pages are built
+// Site switches, read from environment variables (set them on Netlify →
+// Project configuration → Environment variables, then redeploy — most pages are built
 // statically, so a change only shows after a new deployment).
 // ============================================================================
 
@@ -35,7 +35,7 @@ export const CA_LEADS_ENABLED = LEADS_ENABLED && process.env.CA_LEADS_ENABLED ==
  * 18 Oct 2026) unless US_LEADS_ENABLED="false" or LEADS_ENABLED="false".
  * Personal injury is never on the US form. US states restrict paying
  * lawyers for referrals — don't charge firms for US enquiries without
- * checking the rules first. Set US_LEADS_ENABLED="false" in Vercel to pause
+ * checking the rules first. Set US_LEADS_ENABLED="false" on Netlify to pause
  * it: "Request a callback" then shows the "opening soon" notice.
  */
 export const US_LEADS_ENABLED = LEADS_ENABLED && process.env.US_LEADS_ENABLED !== "false";
@@ -60,7 +60,7 @@ export const NZ_SECTION_LIVE = true;
 /**
  * United States (/us) section: false until lawyers are confirmed and
  * lawvoo.com/us is proxied from Netlify. While false, every /us page is
- * marked noindex (app/us/layout.tsx), so nothing on lawvoo-uk.vercel.app/us
+ * marked noindex (app/us/layout.tsx), so nothing on lawvoo.netlify.app/us
  * gets indexed early. Set to true in the same change that adds the Netlify
  * /us rules, the robots.txt sitemap line and the en-US hreflang links.
  */

@@ -17,7 +17,7 @@ export const UK_DATES = {
   listingsOriginal: "27 September 2026",
   /** The extra listings (lib/data/uk-lawyers-extra.ts), checked 30 Sep – 1 Oct. */
   listingsExtra: "1 October 2026",
-  privacy: "22 October 2026",
+  privacy: "16 December 2026",
   terms: "28 September 2026",
   about: "22 October 2026",
   "how-we-verify": "22 October 2026",
@@ -35,7 +35,7 @@ export const IE_DATES = {
   registerCheckLatest: "28 October 2026",
   freeLegalHelp: "30 September 2026",
   irishLanguage: "2 October 2026",
-  privacy: "22 October 2026",
+  privacy: "16 December 2026",
   terms: "28 September 2026",
   about: "22 October 2026",
   "how-we-verify": "24 October 2026",
@@ -43,7 +43,7 @@ export const IE_DATES = {
 } as const;
 
 export const CA_DATES = {
-  privacy: "22 October 2026",
+  privacy: "16 December 2026",
   terms: "2 October 2026",
   about: "22 October 2026",
   "how-we-verify": "22 October 2026",
@@ -51,7 +51,7 @@ export const CA_DATES = {
 } as const;
 
 export const NZ_DATES = {
-  privacy: "28 October 2026",
+  privacy: "16 December 2026",
   terms: "28 October 2026",
   about: "28 October 2026",
   "how-we-verify": "28 October 2026",
