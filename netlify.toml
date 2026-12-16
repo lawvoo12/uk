@@ -1,0 +1,5 @@
+# Next.js assetPrefix "/uk-static": serve CSS/JS from Netlify's /_next folder
+[[redirects]]
+  from = "/uk-static/_next/*"
+  to = "/_next/:splat"
+  status = 200
