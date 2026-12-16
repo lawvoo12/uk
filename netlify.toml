@@ -1,0 +1,10 @@
+# Netlify config for this Next.js app (moved from Vercel, Dec 2026).
+#
+# next.config.ts sets assetPrefix "/uk-static", so pages ask for their CSS/JS
+# at /uk-static/_next/static/... Vercel answered that path itself; Netlify
+# serves the same files at /_next/static/..., so map one onto the other.
+# lawvoo.com's proxy (lawvoo12/law netlify.toml) forwards /uk-static/* here.
+[[redirects]]
+  from = "/uk-static/_next/*"
+  to = "/_next/:splat"
+  status = 200
